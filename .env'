@@ -1,0 +1,48 @@
+# ===============================
+# 🌐 Server Configuration
+# ===============================
+APP_NAME=ParkAndRide
+APP_ENV=development
+APP_PORT=8000
+
+# ===============================
+# 🗃️ Database (MongoDB Atlas or Local)
+# ===============================
+# Example for local MongoDB
+MONGO_URI=mongodb://localhost:27017
+MONGO_DB_NAME=parkandride_db
+
+# Example (if using MongoDB Atlas — comment the local one and use this)
+# MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/?retryWrites=true&w=majority
+# MONGO_DB_NAME=parkandride_db
+
+# ===============================
+# 🔐 JWT Configuration
+# ===============================
+JWT_SECRET_KEY=supersecretjwtkey123
+JWT_ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=60
+
+# ===============================
+# 💳 Payment / Stripe Integration
+# ===============================
+STRIPE_SECRET_KEY=sk_test_51Nxxxxxxyourkeyhere
+STRIPE_PUBLIC_KEY=pk_test_51Nxxxxxxyourkeyhere
+PAYMENT_CURRENCY=INR
+
+# ===============================
+# 🧠 Redis Configuration (optional for caching)
+# ===============================
+REDIS_URL=redis://localhost:6379
+
+# ===============================
+# 🪵 Logging Configuration
+# ===============================
+LOG_LEVEL=INFO
+LOG_FILE=logs/app.log
+
+# ===============================
+# 👤 Admin Defaults (Optional)
+# ===============================
+ADMIN_EMAIL=admin@parkandride.com
+ADMIN_PASSWORD=admin123
